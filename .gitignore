@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+
+# Virtual environments
+venv/
+.env/
+
+# Streamlit
+.streamlit/
+
